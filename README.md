@@ -9,6 +9,7 @@ An n8n automation that pulls in client feedback from a Google Form, runs it thro
 - [Setup guide](docs/SETUP.md) - step-by-step rebuild instructions
 - [n8n workflow export](workflow.json) - credential-free workflow template
 - [Workflow export checklist](docs/WORKFLOW_EXPORT_CHECKLIST.md) - how to safely publish a scrubbed n8n export
+- [Security notes](docs/SECURITY.md) - public-safety and credential hygiene checklist
 - [Sample form responses](sample-data/form_responses.csv) - fabricated input data
 - [Sample analyzed output](sample-data/analyzed_feedback.csv) - fabricated AI-enriched rows
 - [Dashboard Apps Script](apps-script/dashboard.gs) - Google Sheets dashboard builder
@@ -204,7 +205,7 @@ Built by the Apps Script. Combines both feedback tabs, sorts by rating (most urg
 
 ![Google Sheets dashboard tab showing total feedback count, urgency breakdown (Urgent / Watch / Good), and average ratings — all color-coded and auto-updated. Client names, emails, and free-text columns are blurred.](screenshots/dashboard.png)
 
-> These two images are clean diagram renders included with the repo. If you'd rather show your own n8n canvas and Sheets dashboard, just replace the two files in `screenshots/` with your own captures — keep the same filenames and the README links keep working. **Blur name/email columns before uploading real captures.**
+> These images are public-safe previews. Any future screenshots should be reviewed before publishing, with names, emails, Sheet IDs, browser bars, and private workflow values removed or blurred.
 
 ---
 
@@ -298,6 +299,8 @@ This repo is safe to make public. The included `workflow.json` uses placeholders
 - `.gitignore` excludes local env files and any exported workflow that might still contain real credentials, so you don't accidentally commit a live copy.
 
 If you fork this and export your own workflow from n8n, **re-scrub it** before pushing — n8n exports can embed real credential and instance IDs.
+
+See [docs/SECURITY.md](docs/SECURITY.md) for the public-safety checklist used for this repository.
 
 ---
 

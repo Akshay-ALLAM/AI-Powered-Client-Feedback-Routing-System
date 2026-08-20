@@ -38,4 +38,7 @@ package-lock.json
 # --- Temporary / working files ---
 *.tmp
 *.bak
+*.secret
+tokens/
+secrets/
 ~$*
