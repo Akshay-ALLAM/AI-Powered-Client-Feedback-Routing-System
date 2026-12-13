@@ -14,6 +14,8 @@ An n8n automation that pulls in client feedback from a Google Form, runs it thro
 - [Sample analyzed output](sample-data/analyzed_feedback.csv) - fabricated AI-enriched rows
 - [Dashboard Apps Script](apps-script/dashboard.gs) - Google Sheets dashboard builder
 - [Screenshots](screenshots/) - workflow canvas and dashboard preview
+- [Walkthrough video, English](demo/walkthrough-en.mp4) - narrated with an AI voice
+- [Walkthrough video, French](demo/walkthrough-fr.mp4) - narrated with an AI voice (voix IA)
 
 > **Workflow note:** `workflow.json` is a scrubbed public export. Replace the `YOUR_...` placeholders with your own Sheet ID, tab ID, and credentials inside n8n after importing.
 
